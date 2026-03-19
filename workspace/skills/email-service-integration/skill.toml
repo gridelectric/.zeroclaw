@@ -1,0 +1,12 @@
+[skill]
+name = "email-service-integration"
+version = "1.0.0"
+description = "Secure Microsoft Graph API email integration"
+
+[security]
+requires_oauth = true
+secure_credentials = true
+
+[dependencies]
+msraph = "^1.0"
+oauth2 = "^2.0"

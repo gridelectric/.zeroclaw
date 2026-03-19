@@ -1,0 +1,25 @@
+# Secrets / Configuration
+config.toml
+.secret_key
+.env
+*.key
+*.pem
+*.token
+
+# System / Logs
+logs/
+daemon_state.json
+.DS_Store
+.smart-env/event_logs/
+.smart-env/embedding_models/
+ms_graph_token.json
+creds*.json
+*.db-shm
+*.db-wal
+
+# Other
+worktrees/
+.obsidian/
+node_modules/
+dist/
+build/
